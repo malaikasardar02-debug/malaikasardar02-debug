@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Malaika Tahir 👋
 
-<!--
-**malaikasardar02-debug/malaikasardar02-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Biochemistry | Research | Molecular Biology
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Biochemistry student at Quaid-i-Azam University, Islamabad, Pakistan, interested in scientific research, molecular biology, and modern biotechnology.
+
+## 🎓 Education
+- BS Biochemistry
+- Quaid-i-Azam University, Islamabad
+
+## 🔬 Research Interests
+- Molecular Biology
+- Genetic Engineering
+- Cell Signaling
+- Protein Biochemistry
+- Biotechnology
+
+## 💻 Skills
+- Microsoft Office
+- Scientific Documentation
+- Laboratory Techniques
+- Research and Academic Learning
+
+## 🎯 Career Goals
+To develop my research skills, explore international academic opportunities, and contribute to scientific research.
+
+## 📫 Connect With Me
+- Email: Your professional email
+- Location: Pakistan
+-
